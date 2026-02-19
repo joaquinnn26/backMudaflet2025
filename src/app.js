@@ -26,6 +26,8 @@ app.post('/api/mudanza', async (req, res) => {
     }
 
     try {
+        console.log("USER:", config.gmail_nodemailer);
+console.log("PASS:", config.pass_nodemailer ? "OK" : "NO PASS");
         // Configuración del transporte de correo
         const transporter = nodemailer.createTransport({
           service: "gmail",
